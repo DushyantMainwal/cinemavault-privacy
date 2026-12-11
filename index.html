@@ -9,6 +9,8 @@
     h1, h2 { color: #f3f1ec; }
     .badge { color: #e89b3c; font-size: 12px; letter-spacing: 1.4px; text-transform: uppercase; font-weight: 600; }
     a { color: #e89b3c; }
+    pre { white-space: pre-wrap; background: #15171c; border: 1px solid #2b303b; border-radius: 8px; padding: 12px; font-size: 12px; color: #b8bcc6; }
+    code { color: #f3f1ec; }
   </style>
 </head>
 <body>
@@ -30,7 +32,47 @@
   <h2>3. Children's Privacy</h2>
   <p>CinemaVault Pro is intended for adults (18+). It does not collect personal data from anyone, including children.</p>
 
-  <h2>4. Contact</h2>
+  <h2>4. Open-Source Software</h2>
+  <p>CinemaVault Pro includes the following open-source software. The full licence texts are also bundled inside the app package.</p>
+
+  <h3>FFmpeg 7.1.1</h3>
+  <p>The app uses the FFmpeg libraries <code>libavcodec</code>, <code>libavformat</code>, <code>libavutil</code>, <code>libswresample</code> and <code>libswscale</code> from <a href="https://ffmpeg.org">ffmpeg.org</a>. They are licensed under the <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html">GNU Lesser General Public License, version 2.1 or later</a>. FFmpeg is unmodified and ships as separate shared libraries (<code>.so</code> files) inside the app, so they can be replaced with your own build.</p>
+  <ul>
+    <li><strong>Source code:</strong> <a href="https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz">ffmpeg-7.1.1.tar.xz</a></li>
+    <li><strong>Build configuration:</strong> built without GPL, version3 or non-free components (<code>--enable-shared --disable-static --disable-programs --disable-network --disable-everything --enable-avcodec --enable-avformat --enable-swresample --enable-swscale --enable-zlib --enable-libdav1d</code>), with decoders, demuxers, parsers and bitstream filters for common audio, video and subtitle formats.</li>
+    <li><strong>Written offer:</strong> for at least three years from the date you received the app, we will provide the complete corresponding source code for the FFmpeg libraries in CinemaVault Pro, together with the build script used to produce them, at no charge beyond the cost of distribution. Contact the email address below.</li>
+  </ul>
+
+  <h3>dav1d 1.5.1</h3>
+  <p>AV1 decoder from <a href="https://code.videolan.org/videolan/dav1d">VideoLAN</a>, built into <code>libavcodec</code>. Licensed under the BSD 2-Clause licence:</p>
+  <pre>Copyright © 2018-2019, VideoLAN and dav1d authors
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS &quot;AS IS&quot; AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+
+  <h3>AndroidX, Jetpack Compose, Jetpack Media3 (ExoPlayer), Material Icons, Kotlin, kotlinx.coroutines, kotlinx.serialization</h3>
+  <p>Copyright The Android Open Source Project, and JetBrains s.r.o. and contributors. Licensed under the <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License, Version 2.0</a>.</p>
+
+  <h2>5. Contact</h2>
   <p>If you have questions about this privacy policy or the app, please contact the developer at: <strong><a href="mailto:dushyant.mainwal@gmail.com">dushyant.mainwal@gmail.com</a></strong></p>
 </body>
 </html>
