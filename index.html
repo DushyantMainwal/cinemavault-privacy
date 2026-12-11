@@ -25,7 +25,7 @@
   <ul>
     <li><strong>Media / Storage Access (<code>READ_MEDIA_VIDEO</code>):</strong> Used strictly on your device to scan and display local video folders, play local files, and perform user-initiated rename or delete operations.</li>
     <li><strong>Local Preferences:</strong> Playback resume positions, favorites, scene bookmarks, equalizer presets, and picture adjustments are stored locally on your device using Android SharedPreferences and are never transmitted to any developer server.</li>
-    <li><strong>Network Streams:</strong> When you manually enter a remote stream URL (HTTP, HTTPS, HLS, DASH, or RTSP), CinemaVault Pro connects directly to the host you specified in order to stream that media.</li>
+    <li><strong>Network Streams:</strong> When you manually enter a remote stream URL (HTTP, HTTPS, HLS, DASH, RTSP, or RTMP), CinemaVault Pro connects directly to the host you specified in order to stream that media.</li>
     <li><strong>Media Playback Service &amp; Notifications:</strong> Used only to support background audio playback and system media controls.</li>
   </ul>
 
@@ -69,7 +69,14 @@ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
 
-  <h3>AndroidX, Jetpack Compose, Jetpack Media3 (ExoPlayer), Material Icons, Kotlin, kotlinx.coroutines, kotlinx.serialization</h3>
+  <h3>librtmp (RTMP playback)</h3>
+  <p>RTMP stream support uses librtmp from the <a href="https://rtmpdump.mplayerhq.hu">RTMPDump</a> project, as packaged in <a href="https://github.com/ant-media/LibRtmp-Client-for-Android">LibRtmp-Client-for-Android</a>. librtmp is licensed under the <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html">GNU Lesser General Public License, version 2.1 or later</a>; the Android wrapper is licensed under the Apache License, Version 2.0. They are unmodified and ship as a separate shared library (<code>librtmp-jni.so</code>), built without encryption support (<code>NO_CRYPTO</code>).</p>
+  <ul>
+    <li><strong>Source code:</strong> <a href="https://github.com/ant-media/LibRtmp-Client-for-Android/tree/3af6784">LibRtmp-Client-for-Android, commit 3af6784</a></li>
+    <li><strong>Written offer:</strong> the written offer above for FFmpeg also covers the complete corresponding source code for this library.</li>
+  </ul>
+
+  <h3>AndroidX, Jetpack Compose, Jetpack Media3 (ExoPlayer, including its RTMP data source), Material Icons, Kotlin, kotlinx.coroutines, kotlinx.serialization</h3>
   <p>Copyright The Android Open Source Project, and JetBrains s.r.o. and contributors. Licensed under the <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License, Version 2.0</a>.</p>
 
   <h2>5. Contact</h2>
